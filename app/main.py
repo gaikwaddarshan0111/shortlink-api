@@ -1,9 +1,10 @@
 from fastapi import FastAPI
+from app.core.config import settings
 
 app = FastAPI(
-    title = "Shortlink API",
+    title = settings.APP_NAME,
     description="Production ready URL shortener API built with FastAPI and PostgreSQL.",
-    version="1.0.0",
+    version = settings.VERSION,
 )
 
 
